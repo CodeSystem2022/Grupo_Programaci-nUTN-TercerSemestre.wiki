@@ -1,4 +1,5 @@
-{{https://www.google.com/imgres?imgurl=https%3A%2F%2Fvcoprogramming.files.wordpress.com%2F2015%2F02%2Fjava-logo.jpg&tbnid=Jxhm56arAefnsM&vet=12ahUKEwii8Zi46_X-AhUMCLkGHd17CLoQMygEegUIARDJAQ..i&imgrefurl=https%3A%2F%2Fvcoprogramming.wordpress.com%2F2015%2F02%2F08%2Fprogramacion-java-vincular-proyectos-java-a-nuestro-repositorio-en-github%2F&docid=SoGQh2TOu-YELM&w=850&h=850&q=imagenes%20de%20logo%20java%20para%20github&hl=es&ved=2ahUKEwii8Zi46_X-AhUMCLkGHd17CLoQMygEegUIARDJAQ|logo}}
+
+{{https://sp.depositphotos.com/4082633/stock-photo-computer-keyboard-with-coffee-key.html|logo}}
 
 Java es un lenguaje de programación versátil que se puede utilizar para desarrollar una amplia variedad de aplicaciones, desde aplicaciones móviles hasta sistemas empresariales. Algunas de las cosas que se pueden programar con Java incluyen:
 Aplicaciones de escritorio: Java es popular para el desarrollo de aplicaciones de escritorio, como editores de texto, software de gestión de proyectos, aplicaciones de hojas de cálculo, etc.
