@@ -1,4 +1,4 @@
-http://campus.frsr.utn.edu.ar/moodle/pluginfile.php/73946/course/section/9976/AI_Initiative.jpg
+
 Java es un lenguaje de programación versátil que se puede utilizar para desarrollar una amplia variedad de aplicaciones, desde aplicaciones móviles hasta sistemas empresariales. Algunas de las cosas que se pueden programar con Java incluyen:
 
 Aplicaciones de escritorio: Java es popular para el desarrollo de aplicaciones de escritorio, como editores de texto, software de gestión de proyectos, aplicaciones de hojas de cálculo, etc.
