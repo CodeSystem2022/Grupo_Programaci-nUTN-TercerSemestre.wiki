@@ -1,4 +1,4 @@
-Características de Javascript
+# Características de Javascript
 Lenguaje del lado del cliente:
 
 Cuando se dice que un lenguaje es del lado del cliente, nos referimos a que se ejecuta en la máquina del propio cliente a través de un navegador. Algunos de estos lenguajes son el propio javascript, HTML, CSS o Java.
@@ -25,4 +25,4 @@ Además de JS, otros ejemplos de lenguajes interpretados son C#, Ruby, Java o Py
 Muy utilizado por desarrolladores:
 
 A la hora de elegir si aprender o no un nuevo lenguaje, no sólo hay que informarse sobre el tipo de lenguaje o su curva de aprendizaje, si no también su demanda en el mercado. Javascript es en la actualidad uno de los lenguajes más demandados de los últimos años por su versatilidad y su infinita capacidad para crear plataformas cada vez más atractivas. 
-Según un [estudio de requisitos solicitados](https://www.northeastern.edu/graduate/blog/most-popular-programming-languages/) en las ofertas de empleo en el año 2020 realizado por la universidad de Boston Northeastern, Javascript es el segundo lenguaje más demandado sólo por detrás de Python.
+Según un estudio de requisitos solicitados en las ofertas de empleo en el año 2020 realizado por la universidad de Boston Northeastern, Javascript es el segundo lenguaje más demandado sólo por detrás de Python.
