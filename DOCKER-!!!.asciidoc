@@ -1,3 +1,4 @@
+image::https://github.com/CodeSystem2022/Grupo_Programaci-nUTN-TercerSemestre/blob/main/Java/Leccion%2006/docker.jpg[Docker]
 
 
 Docker es una aplicación que permite a los desarrolladores crear y gestionar entornos aislados llamados "contenedores" para ejecutar sus aplicaciones. Imagina que un contenedor es una especie de caja virtual que contiene todos los componentes necesarios para que una aplicación funcione correctamente, como el código, las bibliotecas y las configuraciones. Docker simplifica este proceso al proporcionar una plataforma estandarizada y fácil de usar.
