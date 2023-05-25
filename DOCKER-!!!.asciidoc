@@ -1,5 +1,4 @@
 
-image::https://www.google.com/imgres?imgurl=https%3A%2F%2Frepository-images.githubusercontent.com%2F217431049%2Fc084eb80-1da4-11ea-9406-f2f623e3ccfa&tbnid=5giG_eXgYbjlrM&vet=12ahUKEwj7iITvtZH_AhWRBdQKHVcFAlEQMygHegUIARDLAQ..i&imgrefurl=https%3A%2F%2Fgithub.com%2Ftopics%2Fcompose%3Fl%3Ddockerfile&docid=NqMXeDuq73L0AM&w=1920&h=1081&itg=1&q=imagen%20docker%20jpg&ved=2ahUKEwj7iITvtZH_AhWRBdQKHVcFAlEQMygHegUIARDLAQ[DOCKER]
 
 Docker es una aplicación que permite a los desarrolladores crear y gestionar entornos aislados llamados "contenedores" para ejecutar sus aplicaciones. Imagina que un contenedor es una especie de caja virtual que contiene todos los componentes necesarios para que una aplicación funcione correctamente, como el código, las bibliotecas y las configuraciones. Docker simplifica este proceso al proporcionar una plataforma estandarizada y fácil de usar.
 
