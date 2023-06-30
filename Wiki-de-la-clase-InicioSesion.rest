@@ -1,0 +1,11 @@
+## Descripción
+
+La clase InicioSesion hereda de la clase tk.Tk y se encarga de gestionar el proceso de inicio de sesión en el sistema mediante una interfaz gráfica. Proporciona métodos para verificar las credenciales del usuario y abrir el menú principal en caso de éxito.
+
+## Métodos
+
+__init__(): método constructor que inicializa la ventana de inicio de sesión y configura los elementos gráficos.
+
+verificar_credenciales(): método que verifica las credenciales del usuario en la base de datos y muestra mensajes de error o abre el menú principal según el resultado.
+
+abrir_menu_principal(): método que oculta la ventana de inicio de sesión y abre la ventana del menú principal.
