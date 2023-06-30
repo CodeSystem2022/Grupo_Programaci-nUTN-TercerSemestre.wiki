@@ -1,0 +1,19 @@
+=head2 Atributos:
+
+title: Describe el título de la ventana del menú principal.
+
+geometry: Explica las dimensiones de la ventana.
+
+resizable: Describe la capacidad de redimensionar la ventana.
+
+config: Explica la configuración de la ventana, como el color de fondo.
+
+label: Describe la etiqueta de texto en la ventana.
+
+button1 a button6: Explica los botones y sus respectivas funciones.
+
+=head2 Métodos:
+
+mostrar_opcion1 a mostrar_opcion6: Describe cada función de los botones que muestra una ventana diferente.
+
+
